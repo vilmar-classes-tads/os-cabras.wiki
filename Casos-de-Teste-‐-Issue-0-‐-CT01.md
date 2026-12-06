@@ -8,7 +8,7 @@
 
 * Nome: Discente
 * CPF: 849.234.780-55
-* Coisa3: Colaborador
+* Coisa3: 
 * Coisa4: 
 * Coisa5: 
 

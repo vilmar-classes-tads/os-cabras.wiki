@@ -1,4 +1,4 @@
 Links diretos para os Casos de teste:
 
-1. [PENDENTE]
+1. (https://github.com/vilmar-classes-tads/os-cabras/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT01)
 

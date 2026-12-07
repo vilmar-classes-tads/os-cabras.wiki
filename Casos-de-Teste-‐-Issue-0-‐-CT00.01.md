@@ -8,9 +8,17 @@
 
 * Nome: Discente
 * CPF: 849.234.780-55
-* Coisa3: 
-* Coisa4: 
-* Coisa5: 
+* Email: discente@gmail.com
+* Senha: 123456 
+* Campus: Recife
+* Áreas de Formação: ADS
+* Títulações: Tecnólogo
+* Nome social (opcional): Deescente
+* Sexo (opcional): Masculino
+* Link do Lattes (opcional): https://lattesoalgo.com
+* Telefone (opcional): 1121342637
+
+
 
 | Passo | Ação/Passos | Resultado Esperado |
 | :--- | :--- | :--- |
